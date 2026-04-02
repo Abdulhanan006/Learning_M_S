@@ -1,0 +1,424 @@
+/* Student Dashboard Styles */
+.student-dashboard {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 20px;
+}
+
+.student-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.student-header h1 {
+    margin: 0;
+    color: #333;
+    font-size: 2rem;
+}
+
+.lms-title {
+    font-size: 2rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    flex-grow: 1;
+    text-align: center;
+    letter-spacing: 1px;
+    margin-right: 20px;
+}
+ 
+.student-tabs {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    padding: 15px 20px;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.6);
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.student-tabs button {
+    padding: 14px 28px;
+    border: 2px solid transparent;
+    background: linear-gradient(135deg, #f0f4ff 0%, #e8ecff 100%);
+    color: #667eea;
+    cursor: pointer;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    box-shadow: 0 4px 8px rgba(102, 126, 234, 0.15);
+}
+
+.student-tabs button:hover {
+    background: linear-gradient(135deg, #e0e8ff 0%, #d8e0ff 100%);
+    color: #5568d3;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 16px rgba(102, 126, 234, 0.25);
+    border-color: #667eea;
+}
+
+.student-tabs button.active {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-color: #667eea;
+    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+    transform: translateY(-3px);
+}
+
+.student-tabs button.active:hover {
+    background: linear-gradient(135deg, #5568d3 0%, #663a94 100%);
+    box-shadow: 0 12px 24px rgba(102, 126, 234, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.tab-content {
+    background: linear-gradient(135deg, #ffffff 0%, #f8f9ff 100%);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.6);
+    animation: slideIn 0.4s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.tab-content h2 {
+    color: #333;
+    margin-bottom: 25px;
+    font-size: 1.8rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.error-message {
+    background: #e74c3c;
+    color: white;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.courses-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 24px;
+    margin-top: 20px;
+}
+
+.course-card {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(102, 126, 234, 0.15);
+    transition: all 0.3s ease;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(102, 126, 234, 0.25);
+}
+
+.course-card h3 {
+    margin: 0 0 12px 0;
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #ffffff;
+    letter-spacing: 0.3px;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    line-height: 1.3;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.course-card p {
+    margin: 8px 0;
+    font-size: 0.95rem;
+}
+
+.course-card .category {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.teacher-info {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.teacher-info h4 {
+    margin: 0 0 8px 0;
+    font-size: 0.95rem;
+    color: black;
+}
+
+.teacher-info p {
+    margin: 4px 0;
+    font-size: 0.9rem;
+}
+
+.teacher-info .email {
+    font-size: 0.85rem;
+    opacity: 0.9;
+}
+
+.course-info {
+    margin-top: 10px;
+}
+
+.course-info p {
+    font-weight: bold;
+}
+
+/* Marks Overview */
+.marks-overview,
+.attendance-overview {
+    margin-top: 20px;
+}
+
+.marks-overview h2,
+.attendance-overview h2 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.marks-summary,
+.attendance-summary {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.summary-card {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: rgb(28, 35, 28);
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.summary-card h3 {
+    margin: 0 0 15px 0;
+    font-size: 1rem;
+}
+
+.summary-card .big-number {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin: 0;
+}
+
+.summary-card.present {
+    background: linear-gradient(135deg, #27ae60 0%, #229954 100%);
+}
+
+.summary-card.absent {
+    background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+}
+
+.summary-card.leave {
+    background: linear-gradient(135deg, #f39c12 0%, #d68910 100%);
+}
+
+.course-filter {
+    background: #fffdfd;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.course-filter label {
+    display: block;
+    margin-bottom: 10px;
+    color: #333;
+    font-weight: bold;
+
+/* Student header */
+.student-profile-inline {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.student-name h2 {
+    margin: 0;
+    font-size: 1.25rem;
+    color: #333;
+}
+.role-label {
+    margin: 0;
+    font-size: 0.85rem;
+    color: #666;
+}
+}
+
+.course-filter select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.marks-list,
+.attendance-list {
+    margin-top: 20px;
+}
+
+.marks-table,
+.attendance-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.marks-table thead,
+.attendance-table thead {
+    background: #667eea;
+    color: white;
+}
+
+.marks-table th,
+.marks-table td,
+.attendance-table th,
+.attendance-table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.marks-table tbody tr:hover,
+.attendance-table tbody tr:hover {
+    background: #ecf0f1;
+}
+
+.attendance-table .present {
+    color: #27ae60;
+    font-weight: bold;
+}
+
+.attendance-table .absent {
+    color: #e74c3c;
+    font-weight: bold;
+}
+
+.attendance-table .leave {
+    color: #f39c12;
+    font-weight: bold;
+}
+
+.grade-A,
+.grade-B {
+    color: #27ae60;
+    font-weight: bold;
+}
+
+.grade-C,
+.grade-D {
+    color: #f39c12;
+    font-weight: bold;
+}
+
+.grade-F {
+    color: #e74c3c;
+    font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .student-header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .student-header h1 {
+        font-size: 1.5rem;
+    }
+
+    .student-tabs {
+        flex-direction: column;
+    }
+
+    .courses-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .marks-summary,
+    .attendance-summary {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .marks-table,
+    .attendance-table {
+        font-size: 0.9rem;
+    }
+
+    .marks-table th,
+    .marks-table td,
+    .attendance-table th,
+    .attendance-table td {
+        padding: 8px;
+    }
+}
+/* Attendance View Toggle */
+.attendance-view-toggle {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+    background: #f5f5f5;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.view-btn {
+    flex: 1;
+    padding: 12px 20px;
+    border: none;
+    background: white;
+    color: #333;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.view-btn:hover {
+    background: #f0f0f0;
+}
+
+.view-btn.calendar-view-btn,
+.view-btn.table-view-btn {
+    border: none;
+    padding: 12px 20px;
+}

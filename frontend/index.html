@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#667eea" />
+    <meta name="description" content="Learning Management System - login, courses, attendance, messaging, assignments." />
+    <meta property="og:title" content="LMS" />
+    <meta property="og:description" content="Learning Management System" />
+    <title>Learning Management System</title>
+
+    <!-- Favicon (inline SVG) -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>" />
+
+    <!-- Google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Basic inline styles for initial loading state -->
+    <style>
+      html,body { height:100%; margin:0; font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background: linear-gradient(135deg,#f5f7ff 0%, #eef2ff 100%); }
+      .splash { display:flex; align-items:center; justify-content:center; height:100vh; color:#334155; }
+      .splash-card { text-align:center; background:rgba(255,255,255,0.8); padding:28px; border-radius:12px; box-shadow:0 8px 30px rgba(16,24,40,0.08); max-width:520px; }
+      .splash h1 { margin:0 0 8px; font-size:22px; color:#0f172a; }
+      .splash p { margin:0 0 12px; color:#475569; }
+      .loader { width:36px; height:36px; border-radius:50%; border:4px solid rgba(102,126,234,0.25); border-top-color:#667eea; animation:spin 1s linear infinite; margin:0 auto; }
+      @keyframes spin { to { transform:rotate(360deg); } }
+      .sr-only { position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden; }
+    </style>
+  </head>
+  <body>
+    <div class="splash" id="splash">
+      <div class="splash-card">
+        <h1>Learning Management System</h1>
+        <p>Loading the LMS </p>
+        <div class="loader" aria-hidden="true"></div>
+        <p class="sr-only">Loading</p>
+      </div>
+    </div>
+
+    <div id="root"></div>
+
+    <script type="module">
+      // Remove splash when React mounts
+      window.addEventListener('DOMContentLoaded', () => {
+        const splash = document.getElementById('splash');
+        // keep splash until React mounts; React app should remove it if needed
+        setTimeout(() => { if (splash) splash.style.display = 'none'; }, 3000);
+      });
+    </script>
+
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
